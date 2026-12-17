@@ -3,8 +3,8 @@
 # greater than 100, sorted in descending order.
 
 def filter_orders(order_ids):
-    # TODO: Write your logic here
-    pass
+    
+    return sorted([id for id in order_ids if id % 2 == 0 and id > 100], reverse=True)
 
 # Test Case
 test_data = [10, 105, 120, 44, 202, 300, 75, 110]

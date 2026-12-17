@@ -3,8 +3,11 @@
 # If a key exists in both, the value from 'updates' should overwrite 'current'.
 
 def update_inventory(current, updates):
-    # TODO: Implement merge logic
-    pass
+    result = current.copy()
+    result.update(updates)
+    
+    return result
+
 
 # Test Case
 current_inv = {'Brakes': 10, 'Oil': 5}
